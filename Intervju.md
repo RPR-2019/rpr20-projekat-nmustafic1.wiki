@@ -1,0 +1,13 @@
+1. Na samom početku ovog intervjua, voljela bih da mi okvirno kažete u čemu se ogleda potreba za ovom aplikacijom, odnosno za šta Vam je potrebna ova vrsta aplikacije? 
+2. Koje zadatke želite da ova aplikacija bude u stanju da izvrši?
+3. Ko su korisnici ove aplikacije? 
+4. Koje osobine ima svaki od korisnika? Po čemu se ovi korisnici razlikuju? 
+5. Da li je dopušteno da neka osobina korisnika odnosno podatak o korisniku bude nespecificiran? Koji? 
+6. Da li postoje podaci čija se validnost može zaključiti na osnovu sadržaja tog podatka? Koji su to podaci? Koja su ograničenja na svaki od tih podataka? 
+7. Da li neki podatak o korisniku treba biti jedinstven unutar sistema i koji? 
+8. Da li je moguće ažurirati podatke nekog od korisnika i koje? Da li se promjena nekog od tih podataka odražava na vrijednost nekog drugog podatka koji nije izmijenjen direktno? Na koji način?
+9. Na koji bi način svaki od  korisnika trebao koristiti ovu aplikaciju? Šta je svaki od korisnika u mogućnosti da uradi pri korištenju ove aplikacije, a šta drugim korisnicima nije dopušteno? Molim Vas da što detaljnije odgovorite na ova pitanja s obzirom da nisam u mogućnosti da Vam postavljam pitanja na osnovu Vaših odgovora, a jako je bitno da iskažete sve želje u vezi rada ove aplikacije kako bi ona ispunila Vaša očekivanja.
+10. Da li želite neke određene izvještaje i ako želite ko ima pravo pristupa tim izvještajima?
+11. Želite li voditi neku statistiku vezanu za korisnike ove aplikacije?
+12. Ako smatrate da neki od zadataka koji ste naveli na početku nije dovoljno opisan, molim Vas da pokušate što detaljnije opisati problem tog zadataka i način na koji bi on trebao biti riješen.
+13. U slučaju da kroz ova pitanja niste uspjeli iskazati sva Vaša očekivanja u vezi rada ove aplikacije, molim Vas da to ovdje spomenete i opišete.  
